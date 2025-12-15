@@ -1,0 +1,3 @@
+GPG keys
+GIT dif 
+GIT pull
